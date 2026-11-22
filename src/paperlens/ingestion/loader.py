@@ -8,7 +8,7 @@ def load_pdf(pdf_path):
 
     for page_index in range(len(doc)):
         page = doc[page_index]
-        text = page.get_text()
+        text = page.get_text().replace("\x00", "")
         pages.append({
             "page": page_index + 1,
             "text": text,
@@ -34,7 +34,7 @@ def load_pdf_lines(pdf_path):
                 text = ""
                 for span in line["spans"]:
                     text = text + span["text"]
-                text = " ".join(text.split())
+                text = " ".join(text.replace("\x00", "").split())
 
                 if text == "":
                     continue

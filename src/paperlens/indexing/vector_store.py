@@ -19,11 +19,16 @@ def to_metadata(row):
     }
 
 
+# Phase 2 (Vector store): remove the NUL character, which PostgreSQL cannot store in a text field
+def clean_value(value):
+    return value.replace("\x00", "")
+
+
 # Phase 2 (Vector store): embed every chunk and save it in the chunks table (saving the same chunk again replaces it)
 def add_chunks(chunks):
     texts = []
     for chunk in chunks:
-        texts.append(chunk["text"])
+        texts.append(clean_value(chunk["text"]))
 
     embeddings = embed_texts(texts)
 
@@ -36,13 +41,13 @@ def add_chunks(chunks):
                     doc_id=chunk["doc_id"],
                     owner_id=chunk["owner_id"],
                     file_hash=chunk["file_hash"],
-                    filename=chunk["filename"],
+                    filename=clean_value(chunk["filename"]),
                     chunk_index=chunk["chunk_index"],
-                    section=chunk["section"],
+                    section=clean_value(chunk["section"]),
                     page_start=chunk["page_start"],
                     page_end=chunk["page_end"],
                     word_count=chunk["word_count"],
-                    text=chunk["text"],
+                    text=texts[i],
                     embedding=embeddings[i],
                 )
             )

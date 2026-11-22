@@ -39,7 +39,7 @@ def embed_batch(texts, task_type):
             if attempt == MAX_TRIES - 1 or not is_temporary_error(error):
                 raise
             print("Gemini embeddings are busy, waiting before try", attempt + 2, "of", MAX_TRIES)
-            time.sleep(5 * (attempt + 1))
+            time.sleep(15 * (attempt + 1))
 
 
 # Phase 2 (Embeddings): turn the texts of document chunks into lists of numbers, 50 texts per request
@@ -47,7 +47,11 @@ def embed_texts(texts):
     vectors = []
 
     for start in range(0, len(texts), BATCH_SIZE):
-        vectors = vectors + embed_batch(texts[start:start + BATCH_SIZE], "RETRIEVAL_DOCUMENT")
+        if start > 0:
+            time.sleep(1)
+        vectors = vectors + embed_batch(
+            texts[start : start + BATCH_SIZE], "RETRIEVAL_DOCUMENT"
+        )
 
     return vectors
 
