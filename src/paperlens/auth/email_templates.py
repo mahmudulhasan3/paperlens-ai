@@ -129,7 +129,10 @@ def welcome_email(name, app_url):
     body = body + """
     <p style="margin:24px 0 0 0;font-size:15px;line-height:1.7;color:#4b5563;">
     Best regards,<br>
-    <strong style="color:#111827;">PaperLens-AI Team</strong>
+    <a href="https://www.linkedin.com/in/mahmudulhasan03"
+       style="color:#2563eb;text-decoration:none;font-weight:bold;">
+       Mahmudul Hasan
+    </a>
     </p>
     """
     return "Welcome to PaperLens-AI", layout(
