@@ -107,6 +107,32 @@ section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {flex: 1; 
 section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] > div, section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] > [data-testid="stVerticalBlock"] {flex: 1; min-height: calc(100vh - 6rem);}
 .st-key-account_box {margin-top: auto; padding-top: 0.6rem; border-top: 1px solid var(--border);}
 .st-key-account_box button {width: 100%;}
+
+div[role="dialog"] {background: var(--bg) !important; border: 1px solid var(--border) !important; border-radius: 16px !important;}
+div[role="dialog"] p, div[role="dialog"] span, div[role="dialog"] label, div[role="dialog"] li, div[role="dialog"] h1, div[role="dialog"] h2, div[role="dialog"] h3 {color: var(--text) !important;}
+div[role="dialog"] [data-testid="stCaptionContainer"] p {color: var(--muted) !important;}
+div[role="dialog"] [data-testid^="stBaseButton-"] p, div[role="dialog"] [data-testid^="stBaseButton-"] span {color: var(--text) !important;}
+div[role="dialog"] [data-testid="stBaseButton-primary"] p, div[role="dialog"] [data-testid="stBaseButton-primary"] span, div[role="dialog"] [data-testid="stBaseButton-primaryFormSubmit"] p, div[role="dialog"] [data-testid="stBaseButton-primaryFormSubmit"] span {color: var(--accent-text) !important;}
+div[role="dialog"] button[aria-label="Close"] {background: transparent !important; border: none !important;}
+div[role="dialog"] button[aria-label="Close"] svg {fill: var(--text) !important; color: var(--text) !important;}
+
+.auth-title {font-size: 1.05rem; font-weight: 700; margin: 0.8rem 0 0.1rem 0;}
+.st-key-auth_switch {background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; padding: 4px;}
+.st-key-auth_switch [data-testid="stHorizontalBlock"] {gap: 4px;}
+div[role="dialog"] .st-key-auth_switch [data-testid^="stBaseButton-"] {border: none !important; background: transparent !important; border-radius: 9px !important; box-shadow: none !important; min-height: 2.3rem;}
+div[role="dialog"] .st-key-auth_switch [data-testid^="stBaseButton-"] p {color: var(--muted) !important; font-weight: 500;}
+div[role="dialog"] .st-key-auth_switch [data-testid^="stBaseButton-"]:hover {background: var(--hover) !important;}
+div[role="dialog"] .st-key-auth_switch [data-testid="stBaseButton-primary"] {background: var(--bg) !important; border: 1px solid var(--border) !important;}
+div[role="dialog"] .st-key-auth_switch [data-testid="stBaseButton-primary"] p {color: var(--text) !important; font-weight: 700;}
+div[role="dialog"] .st-key-auth_switch [data-testid="stBaseButton-primary"]:hover {background: var(--bg) !important; filter: none !important;}
+input:-webkit-autofill, input:-webkit-autofill:hover, input:-webkit-autofill:focus, input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px var(--bg2) inset !important;
+    box-shadow: 0 0 0 1000px var(--bg2) inset !important;
+    -webkit-text-fill-color: var(--text) !important;
+    caret-color: var(--text) !important;
+    border-radius: 12px;
+    transition: background-color 9999s ease-in-out 0s;
+}
 """
 
 # UI step 0: everything that must survive a rerun lives in the session
@@ -439,18 +465,18 @@ def delete_chat(chat_id):
     st.rerun()
 
 
-# UI helper: go back to the chat page from the login page or the settings page
+# UI helper: go back to the chat page from the settings page
 def go_to_chat():
     st.session_state["view"] = "chat"
     st.rerun()
 
 
-# UI helper: show the login page from the beginning
+# UI helper: open the login popup from the beginning
 def open_login():
     st.session_state["auth_step"] = "login"
     st.session_state["auth_email"] = ""
-    st.session_state["view"] = "login"
-    st.rerun()
+    st.session_state["unverified_email"] = ""
+    login_dialog()
 
 
 # UI helper: a short error text from the server answer
@@ -491,211 +517,220 @@ def start_login(email, password):
 
     if response.status_code == 403:
         st.session_state["unverified_email"] = email
-        st.rerun()
+        st.rerun(scope="fragment")
 
     st.error(error_text(response))
 
 
-# UI helper: the two buttons at the top of the login page, the one that is open is green
+# UI helper: the switch at the top of the login popup, two equal tabs, the open one looks selected
 def show_mode_buttons(step):
-    col_login, col_signup = st.columns(2)
+    with st.container(key="auth_switch"):
+        col_login, col_signup = st.columns(2)
 
-    if col_login.button(
-        "Log in", type="primary" if step == "login" else "secondary", key="mode_login"
-    ):
-        st.session_state["auth_step"] = "login"
-        st.rerun()
+        if col_login.button(
+            "Log in",
+            type="primary" if step == "login" else "secondary",
+            key="mode_login",
+            width="stretch",
+        ):
+            st.session_state["auth_step"] = "login"
+            st.rerun(scope="fragment")
 
-    if col_signup.button(
-        "Sign up",
-        type="primary" if step == "signup" else "secondary",
-        key="mode_signup",
-    ):
-        st.session_state["auth_step"] = "signup"
-        st.rerun()
+        if col_signup.button(
+            "Sign up",
+            type="primary" if step == "signup" else "secondary",
+            key="mode_signup",
+            width="stretch",
+        ):
+            st.session_state["auth_step"] = "signup"
+            st.rerun(scope="fragment")
 
 
-# UI page: log in, sign up, email confirmation code, forgot password
-def show_login_page():
-    left, middle, right = st.columns([1, 4, 1])
+# UI popup: log in, sign up, email confirmation code, forgot password
+@st.dialog("Welcome to PaperLens-AI")
+def login_dialog():
+    step = st.session_state["auth_step"]
+    email = st.session_state["auth_email"]
 
-    with middle:
-        if st.button("← Back to chat", key="login_back"):
-            go_to_chat()
+    if step in ["login", "signup"]:
+        show_mode_buttons(step)
 
+    if step == "login":
         st.markdown(
-            '<div class="page-title">PaperLens-AI</div>', unsafe_allow_html=True
+            '<div class="auth-title">Log in to your account</div>',
+            unsafe_allow_html=True,
         )
-        step = st.session_state["auth_step"]
-        email = st.session_state["auth_email"]
+        st.caption("Your saved chats and papers will be there.")
 
-        if step in ["login", "signup"]:
-            show_mode_buttons(step)
+        if st.session_state["unverified_email"] != "":
+            unverified = st.session_state["unverified_email"]
+            st.warning(
+                "Your email is not confirmed yet. Confirm it with a code, then log in."
+            )
 
-        if step == "login":
-            if st.session_state["unverified_email"] != "":
-                unverified = st.session_state["unverified_email"]
-                st.warning(
-                    "Your email is not confirmed yet. Confirm it with a code, then log in."
+            if st.button("Send a verification code", key="send_verification"):
+                requests.post(
+                    API_URL + "/auth/resend-code",
+                    json={"email": unverified},
+                    timeout=60,
                 )
+                st.session_state["auth_email"] = unverified
+                st.session_state["otp_hint"] = mask_email(unverified)
+                st.session_state["unverified_email"] = ""
+                st.session_state["auth_step"] = "otp"
+                st.rerun(scope="fragment")
 
-                if st.button("Send a verification code", key="send_verification"):
-                    requests.post(
-                        API_URL + "/auth/resend-code",
-                        json={"email": unverified},
+        with st.form("auth_login_form"):
+            login_email = st.text_input("Email", value=email, placeholder="Email")
+            login_password = st.text_input(
+                "Password", type="password", placeholder="Password"
+            )
+            submitted = st.form_submit_button("Log in", type="primary", width="stretch")
+
+        if submitted:
+            st.session_state["auth_email"] = login_email.strip().lower()
+            start_login(login_email.strip().lower(), login_password)
+
+        if st.button("Forgot password?", key="forgot_link"):
+            st.session_state["auth_email"] = email
+            st.session_state["auth_step"] = "forgot"
+            st.rerun(scope="fragment")
+
+    elif step == "signup":
+        st.markdown(
+            '<div class="auth-title">Create your free account</div>',
+            unsafe_allow_html=True,
+        )
+        st.caption("We will send a code to your email to confirm that it is yours.")
+
+        with st.form("auth_signup_form"):
+            name = st.text_input("Name", placeholder="Name", max_chars=100)
+            signup_email = st.text_input("Email", placeholder="Email")
+            password = st.text_input(
+                "Password (at least 8 characters)",
+                type="password",
+                placeholder="Password",
+            )
+            confirm = st.text_input(
+                "Confirm password", type="password", placeholder="Confirm password"
+            )
+            submitted = st.form_submit_button(
+                "Create account", type="primary", width="stretch"
+            )
+
+        if submitted:
+            if name.strip() == "":
+                st.error("Please enter your name.")
+            elif password != confirm:
+                st.error("The two passwords are not the same.")
+            else:
+                with st.spinner("Sending the code..."):
+                    response = requests.post(
+                        API_URL + "/auth/signup",
+                        json={
+                            "name": name,
+                            "email": signup_email,
+                            "password": password,
+                        },
                         timeout=60,
                     )
-                    st.session_state["auth_email"] = unverified
-                    st.session_state["otp_hint"] = mask_email(unverified)
-                    st.session_state["unverified_email"] = ""
+
+                if response.status_code == 201:
+                    st.session_state["auth_email"] = signup_email.strip().lower()
+                    st.session_state["otp_hint"] = response.json()["email_hint"]
                     st.session_state["auth_step"] = "otp"
-                    st.rerun()
-
-            with st.form("auth_login_form"):
-                login_email = st.text_input("Email", value=email, placeholder="Email")
-                login_password = st.text_input(
-                    "Password", type="password", placeholder="Password"
-                )
-                submitted = st.form_submit_button("Log in", type="primary")
-
-            if submitted:
-                st.session_state["auth_email"] = login_email.strip().lower()
-                start_login(login_email.strip().lower(), login_password)
-
-            if st.button("Forgot password?", key="forgot_link"):
-                st.session_state["auth_email"] = email
-                st.session_state["auth_step"] = "forgot"
-                st.rerun()
-
-            st.caption("New here? Press Sign up above.")
-
-        elif step == "signup":
-            with st.form("auth_signup_form"):
-                name = st.text_input("Name", placeholder="Name", max_chars=100)
-                signup_email = st.text_input("Email", placeholder="Email")
-                password = st.text_input(
-                    "Password (at least 8 characters)",
-                    type="password",
-                    placeholder="Password",
-                )
-                confirm = st.text_input(
-                    "Confirm password", type="password", placeholder="Confirm password"
-                )
-                submitted = st.form_submit_button("Continue", type="primary")
-
-            if submitted:
-                if name.strip() == "":
-                    st.error("Please enter your name.")
-                elif password != confirm:
-                    st.error("The two passwords are not the same.")
+                    st.rerun(scope="fragment")
                 else:
-                    with st.spinner("Sending the code..."):
-                        response = requests.post(
-                            API_URL + "/auth/signup",
-                            json={
-                                "name": name,
-                                "email": signup_email,
-                                "password": password,
-                            },
-                            timeout=60,
-                        )
+                    st.error(error_text(response))
 
-                    if response.status_code == 201:
-                        st.session_state["auth_email"] = signup_email.strip().lower()
-                        st.session_state["otp_hint"] = response.json()["email_hint"]
-                        st.session_state["auth_step"] = "otp"
-                        st.rerun()
-                    else:
-                        st.error(error_text(response))
+    elif step == "otp":
+        st.markdown(
+            "We sent a 6-digit code to **"
+            + html.escape(st.session_state["otp_hint"])
+            + "**."
+        )
+        st.caption(
+            "Enter it to confirm your email. The code works for 10 minutes. Check the spam folder too."
+        )
 
-            st.caption("We will send a code to your email to confirm that it is yours.")
+        with st.form("auth_otp_form"):
+            code = st.text_input("6-digit code", max_chars=6, placeholder="123456")
+            submitted = st.form_submit_button("Verify", type="primary", width="stretch")
 
-        elif step == "otp":
-            st.markdown(
-                "We sent a 6-digit code to **"
-                + html.escape(st.session_state["otp_hint"])
-                + "**."
-            )
-            st.caption(
-                "Enter it to confirm your email. The code works for 10 minutes. Check the spam folder too."
+        if submitted:
+            response = requests.post(
+                API_URL + "/auth/verify-email",
+                json={"email": email, "code": code.strip()},
+                timeout=60,
             )
 
-            with st.form("auth_otp_form"):
-                code = st.text_input("6-digit code", max_chars=6, placeholder="123456")
-                submitted = st.form_submit_button("Verify", type="primary")
+            if response.status_code == 200:
+                st.session_state["auth_step"] = "verified"
+                st.rerun(scope="fragment")
+            else:
+                st.error(error_text(response))
 
-            if submitted:
+        if st.button("Send a new code", key="otp_resend"):
+            requests.post(
+                API_URL + "/auth/resend-code", json={"email": email}, timeout=60
+            )
+            st.info(
+                "If this email is waiting for confirmation, we sent a new code. Please wait a minute between requests."
+            )
+
+        if st.button("Back to sign up", key="otp_back"):
+            st.session_state["auth_step"] = "signup"
+            st.rerun(scope="fragment")
+
+    elif step == "verified":
+        st.success("Your email is confirmed. Your account is ready!")
+        st.caption("We also sent you a welcome email.")
+
+        if st.button(
+            "Log in now", type="primary", key="verified_login", width="stretch"
+        ):
+            st.session_state["auth_step"] = "login"
+            st.rerun(scope="fragment")
+
+    elif step == "forgot":
+        st.markdown("Enter your email. We will send a link to choose a new password.")
+
+        with st.form("auth_forgot_form"):
+            typed_email = st.text_input("Email", value=email, placeholder="Email")
+            submitted = st.form_submit_button(
+                "Send reset link", type="primary", width="stretch"
+            )
+
+        if submitted:
+            with st.spinner("Sending..."):
                 response = requests.post(
-                    API_URL + "/auth/verify-email",
-                    json={"email": email, "code": code.strip()},
+                    API_URL + "/auth/forgot-password",
+                    json={"email": typed_email},
                     timeout=60,
                 )
 
-                if response.status_code == 200:
-                    st.session_state["auth_step"] = "verified"
-                    st.rerun()
-                else:
-                    st.error(error_text(response))
+            if response.status_code == 200:
+                st.session_state["auth_email"] = typed_email.strip().lower()
+                st.session_state["auth_step"] = "forgot_sent"
+                st.rerun(scope="fragment")
+            else:
+                st.error(error_text(response))
 
-            if st.button("Send a new code", key="otp_resend"):
-                requests.post(
-                    API_URL + "/auth/resend-code", json={"email": email}, timeout=60
-                )
-                st.info(
-                    "If this email is waiting for confirmation, we sent a new code. Please wait a minute between requests."
-                )
+        if st.button("Back to log in", key="forgot_back"):
+            st.session_state["auth_step"] = "login"
+            st.rerun(scope="fragment")
 
-            if st.button("Back to sign up", key="otp_back"):
-                st.session_state["auth_step"] = "signup"
-                st.rerun()
+    else:
+        st.success(
+            "If an account exists for "
+            + email
+            + ", we sent a link to choose a new password."
+        )
+        st.caption("The link works for 30 minutes. Check the spam folder too.")
 
-        elif step == "verified":
-            st.success("Your email is confirmed. Your account is ready!")
-            st.caption("We also sent you a welcome email.")
-
-            if st.button("Log in now", type="primary", key="verified_login"):
-                st.session_state["auth_step"] = "login"
-                st.rerun()
-
-        elif step == "forgot":
-            st.markdown(
-                "Enter your email. We will send a link to choose a new password."
-            )
-
-            with st.form("auth_forgot_form"):
-                typed_email = st.text_input("Email", value=email, placeholder="Email")
-                submitted = st.form_submit_button("Send reset link", type="primary")
-
-            if submitted:
-                with st.spinner("Sending..."):
-                    response = requests.post(
-                        API_URL + "/auth/forgot-password",
-                        json={"email": typed_email},
-                        timeout=60,
-                    )
-
-                if response.status_code == 200:
-                    st.session_state["auth_email"] = typed_email.strip().lower()
-                    st.session_state["auth_step"] = "forgot_sent"
-                    st.rerun()
-                else:
-                    st.error(error_text(response))
-
-            if st.button("Back to log in", key="forgot_back"):
-                st.session_state["auth_step"] = "login"
-                st.rerun()
-
-        else:
-            st.success(
-                "If an account exists for "
-                + email
-                + ", we sent a link to choose a new password."
-            )
-            st.caption("The link works for 30 minutes. Check the spam folder too.")
-
-            if st.button("Back to log in", key="forgot_sent_back"):
-                st.session_state["auth_step"] = "login"
-                st.rerun()
+        if st.button("Back to log in", key="forgot_sent_back"):
+            st.session_state["auth_step"] = "login"
+            st.rerun(scope="fragment")
 
 
 # UI page: choose a new password after the link in the reset email was opened
@@ -728,7 +763,6 @@ def show_reset_page(token):
                 if response.status_code == 200:
                     st.query_params.clear()
                     st.session_state["auth_step"] = "login"
-                    st.session_state["view"] = "login"
                     st.session_state["notice"] = (
                         "Your password was changed. Please log in."
                     )
@@ -924,11 +958,7 @@ if reset_token != "" and st.session_state["is_guest"]:
     show_reset_page(reset_token)
     st.stop()
 
-# UI step 4: the login page and the settings page replace the chat page while they are open
-if st.session_state["view"] == "login" and st.session_state["is_guest"]:
-    show_login_page()
-    st.stop()
-
+# UI step 4: the settings page replaces the chat page while it is open
 if st.session_state["view"] == "settings" and not st.session_state["is_guest"]:
     show_settings_page()
     st.stop()
