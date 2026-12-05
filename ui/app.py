@@ -46,7 +46,9 @@ DARK_VARS = "--bg: #212121; --bg2: #171717; --text: #ececec; --muted: #a1a1aa; -
 
 # UI step 0: the look of the whole page, written once with the colour names above
 BASE_RULES = """
-#MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] {display: none !important;}
+#MainMenu, footer, [data-testid="stDecoration"], [data-testid="stMainMenu"], [data-testid="stAppDeployButton"], .stDeployButton {display: none !important;}
+[data-testid="stExpandSidebarButton"], [data-testid="stSidebarCollapsedControl"], [data-testid="collapsedControl"], [data-testid="stSidebarCollapseButton"] {visibility: visible !important; opacity: 1 !important;}
+[data-testid="stExpandSidebarButton"] svg, [data-testid="stSidebarCollapsedControl"] svg, [data-testid="collapsedControl"] svg, [data-testid="stSidebarCollapseButton"] svg {fill: var(--text) !important; color: var(--text) !important;}
 .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"], [data-testid="stBottom"], [data-testid="stBottom"] > div {background: var(--bg) !important;}
 .block-container {max-width: 760px; padding-top: 5rem; padding-bottom: 7rem;}
 section[data-testid="stSidebar"], section[data-testid="stSidebar"] > div {background: var(--bg2) !important;}
