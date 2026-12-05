@@ -25,7 +25,7 @@ Upload PDFs, ask questions, summarize, compare papers, or extract specific infor
 
 <div align="center">
 
-![PaperLens-AI Chat](docs/screenshots/chat.png)
+![PaperLens-AI Chat](docs/screenshots/image.png)
 
 *Answers with numbered, page-level citations.*
 
