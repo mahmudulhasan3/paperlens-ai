@@ -56,27 +56,54 @@ def classify_intent(message):
     return "qa"
 
 
+# Phase 5 (Router): the full file name in small letters
+def full_name(doc):
+    return doc["filename"].lower()
+
+
+# Phase 5 (Router): the file name without the .pdf ending, in small letters
+def short_name(doc):
+    name = doc["filename"].lower()
+    if name.endswith(".pdf"):
+        name = name[:-4]
+
+    return name
+
+
+# Phase 5 (Router): drop a name that is only a part of a longer matched name (paper1 inside paper10)
+def drop_parts(matched, name_of):
+    result = []
+
+    for doc in matched:
+        is_part = False
+        for other in matched:
+            if name_of(doc) != name_of(other) and name_of(doc) in name_of(other):
+                is_part = True
+
+        if not is_part:
+            result.append(doc)
+
+    return result
+
+
 # Phase 5 (Router): find the documents named in the message, the full file name first (paper1.pdf before paper1)
 def find_mentioned(message, docs):
     lowered = message.lower()
 
     exact = []
     for doc in docs:
-        if doc["filename"].lower() in lowered:
+        if full_name(doc) in lowered:
             exact.append(doc)
 
     if len(exact) > 0:
-        return exact
+        return drop_parts(exact, full_name)
 
     mentioned = []
     for doc in docs:
-        name = doc["filename"].lower()
-        if name.endswith(".pdf"):
-            name = name[:-4]
-        if name in lowered:
+        if short_name(doc) in lowered:
             mentioned.append(doc)
 
-    return mentioned
+    return drop_parts(mentioned, short_name)
 
 
 # Phase 5 (Router): ask the user which document, when it cannot be decided from the message
