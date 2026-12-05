@@ -1,0 +1,2005 @@
+[
+  {
+    "id": "q1",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The primary purpose of the MIRAGE framework is to provide faithful answer attribution in retrieval-augmented generation (RAG) applications [1]. By utilizing model internals, MIRAGE aims to ensure the trustworthiness of RAG outputs by identifying context-sensitive answer tokens and matching them with the retrieved documents that contributed to their prediction [2][1]. This approach is designed to verify whether a model's answer is supported by the retrieved sources, thereby helping to ensure that the large language model is not \"right for the wrong reasons\" [2][3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1579,
+      "latency": 3.81
+    },
+    "paperlens": {
+      "answer": "- The primary purpose of the MIRAGE framework is to provide faithful answer attribution in retrieval-augmented generation (RAG) applications by utilizing model internals. [1]\n- The MIRAGE framework aims to ensure the trustworthiness of RAG outputs by detecting context-sensitive answer tokens and pairing them with the retrieved documents that contributed to their prediction. [2][3][1]\n- MIRAGE serves as a tool to verify whether model answers are supported by retrieved sources. [2][3][1][4]\n- MIRAGE helps to ensure that a large language model is not \"right for the wrong reasons.\" [3]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "tokens": 5184,
+      "latency": 5.79
+    }
+  },
+  {
+    "id": "q2",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 2,
+    "page_end": 2,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The primary purpose of MIRAGE is to serve as a model internals-based answer attribution framework for retrieval-augmented generation (RAG) applications [1][2]. It aims to ensure the trustworthiness of RAG outputs by identifying context-sensitive tokens and matching them with influential tokens in retrieved sources to verify that a model's answer is faithfully supported [3][1]. By doing so, MIRAGE ensures that an LLM is not \"right for the wrong reasons\" [3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1757,
+      "latency": 5.39
+    },
+    "paperlens": {
+      "answer": "- The primary purpose of MIRAGE is to provide faithful answer attribution in retrieval-augmented generation (RAG) applications. [1][2]\n- MIRAGE is used to ensure that a large language model (LLM) is not \"right for the wrong reasons\" by identifying context-sensitive tokens and attributing them to the retrieved documents that contributed to their prediction. [3][1][4]\n- By using model internals, MIRAGE aims to verify whether an answer is faithfully supported by the retrieved sources. [1][4][2]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 4563,
+      "latency": 15.8
+    }
+  },
+  {
+    "id": "q3",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 2,
+    "page_end": 3,
+    "dense_rank": 0,
+    "hybrid_rank": 0,
+    "baseline": {
+      "answer": "A potential drawback of using NLI systems to verify generated text is their brittleness in challenging scenarios and their tendency to exploit shallow heuristics [1]. Additionally, NLI models may result in wrong answer attribution because they might identify a document as entailing an answer when it is actually only making a specific token more likely, reflecting a discrepancy between logical entailment and actual context usage during generation [2]. Furthermore, machine translation of queries and documents to English for use with NLI systems can lead to information loss due to imprecise translation [3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 10
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 17,
+          "page_end": 17
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 1431,
+      "latency": 11.11
+    },
+    "paperlens": {
+      "answer": "- NLI systems are considered brittle in challenging scenarios. [1]\n- NLI systems have a tendency to exploit shallow heuristics. [1]\n- NLI systems are sensitive to surface-level similarity. [2]\n- NLI systems can be unreliable in cases where a model's context usage is not straightforward. [2]\n- The use of NLI model predictions as references is far from ideal. [1]\n- Using NLI model predictions as references may undermine the reliability of quantitative evaluation results. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 10
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 5346,
+      "latency": 10.55
+    }
+  },
+  {
+    "id": "q4",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 3,
+    "page_end": 4,
+    "dense_rank": 8,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 987,
+      "latency": 1.17
+    },
+    "paperlens": {
+      "answer": "- A major drawback of the surrogate model technique developed by Cohen-Wang et al. is that it requires a large amount of context to learn the surrogate model. [1]\n- The surrogate model technique developed by Cohen-Wang et al. requires numerous LLM forward passes to learn the surrogate model. [1]\n- The requirement for a large amount of context and numerous LLM forward passes results in a coarser attribution for the full generated output. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 3,
+          "page_end": 4
+        }
+      ],
+      "tokens": 6975,
+      "latency": 7.62
+    }
+  },
+  {
+    "id": "q5",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 5,
+    "page_end": 5,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "To create a contrastive alternative for a context-sensitive token, the context is excluded from the prompt while the original generated prefix is retained [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "tokens": 1253,
+      "latency": 3.15
+    },
+    "paperlens": {
+      "answer": "- When performing contextual cues imputation, a contrastive alternative y^c_i for a context-sensitive token y_i is created by excluding the context c from the prompt while maintaining the original generated prefix y_<i. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "tokens": 3727,
+      "latency": 6.26
+    }
+  },
+  {
+    "id": "q6",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 5,
+    "page_end": 6,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The XOR-AttriQA experimental setup includes 4720 test tuples [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 5,
+          "page_end": 6
+        }
+      ],
+      "tokens": 1900,
+      "latency": 0.72
+    },
+    "paperlens": {
+      "answer": "- The XOR-AttriQA experimental setup includes 4,720 test tuples. [1][2]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 5,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 15,
+          "page_end": 15
+        }
+      ],
+      "tokens": 3808,
+      "latency": 13.56
+    }
+  },
+  {
+    "id": "q7",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 6,
+    "page_end": 6,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "MIRAGE variants perform similarly across all languages by exploiting the internals of the multilingual RAG model [1]. In contrast, NLI ORIG answer attribution performances are largely language-dependent due to the unbalanced multilingual abilities of the TRUE NLI model [1]. MIRAGE's performance across languages is comparable to that of NLI MT, which requires an extra translation step to operate on English inputs [2][1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "tokens": 1879,
+      "latency": 3.86
+    },
+    "paperlens": {
+      "answer": "- MIRAGE performs similarly across all languages. [1]\n- MIRAGE utilizes the internals of a multilingual RAG model. [1][2]\n- Entailment-based methods (such as NLI ORIG) show performances that are largely language-dependent. [1]\n- The language-dependency of entailment-based methods is due to the unbalanced multilingual abilities of the TRUE NLI model. [1]\n- MIRAGE's performance across languages is comparable to that of NLI MT. [1][2]\n- NLI MT requires an additional translation step to process English inputs. [1][2][3][4]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 7
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 5936,
+      "latency": 4.72
+    }
+  },
+  {
+    "id": "q8",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 7,
+    "page_end": 7,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The primary source of the questions in the ELI5 dataset is the “Explain Like I’m Five” subreddit [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "tokens": 1486,
+      "latency": 2.59
+    },
+    "paperlens": {
+      "answer": "- The primary source of the questions found in the ELI5 dataset is the “Explain Like I’m Five” subreddit. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "tokens": 3271,
+      "latency": 3.03
+    }
+  },
+  {
+    "id": "q9",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 8,
+    "page_end": 8,
+    "dense_rank": 0,
+    "hybrid_rank": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 996,
+      "latency": 4.49
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 964,
+      "latency": 4.32
+    }
+  },
+  {
+    "id": "q10",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 8,
+    "page_end": 9,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Library staff must desensitize a book during the checkout process to prevent the alarm from going off when the book leaves or enters the library [1][2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 1300,
+      "latency": 1.46
+    },
+    "paperlens": {
+      "answer": "- Library staff must desensitize a book during the checkout process to prevent the security alarm from going off when the book leaves or enters the library. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "tokens": 3361,
+      "latency": 6.5
+    }
+  },
+  {
+    "id": "q11",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 9,
+    "page_end": 9,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "MIRAGE avoids incorrect alerts by leveraging model internals to evaluate the trustworthiness of answers [1][2]. Unlike previous methods based on prompting or external NLI validators, MIRAGE detects context-sensitive answer spans and matches them with contextual cues in retrieved sources [1][2]. This approach helps mitigate issues where methods rely on surface-level similarity [3]. By exploiting these interpretability insights, MIRAGE reduces the risk of false positives [3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 1664,
+      "latency": 1.75
+    },
+    "paperlens": {
+      "answer": "- The MIRAGE system leverages model internals to detect and match context-sensitive answer spans with contextual cues in retrieved sources. [1][2][3]\n- This approach allows MIRAGE to produce faithful attributions that reflect the actual context. [4][2][5]\n- This approach addresses limitations found in prompting or external NLI validator methods. [4][6][7]\n- By utilizing model internals rather than relying solely on entailment or self-citation, MIRAGE can identify instances where answer attributions may be incorrect or lack supporting evidence. [8][9][4][2][10]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 9,
+          "page_end": 10
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "tokens": 5726,
+      "latency": 10.93
+    }
+  },
+  {
+    "id": "q12",
+    "answerable": true,
+    "document": "2024.emnlp-main.347.pdf",
+    "page_start": 10,
+    "page_end": 10,
+    "dense_rank": 5,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Within the CCI component, contrastive feature attribution is used [1][2]. Specifically, the framework employs a gradient-based approach, where the L2 norm of the gradient vector over the input embedding of a context token is calculated [2]. The framework is method-agnostic, meaning other feature attribution techniques could be utilized, though their evaluation is left to future work [3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 10,
+          "page_end": 10
+        }
+      ],
+      "tokens": 1309,
+      "latency": 1.3
+    },
+    "paperlens": {
+      "answer": "- The MIRAGE framework is method-agnostic. [1][2]\n- The MIRAGE framework allows the implementation of different feature attribution techniques within the Contextual Cues Imputation (CCI) step. [2][3]\n- A gradient-based approach can be utilized as a feature attribution technique. [1][3]\n- Contrastive feature attribution can be utilized as a feature attribution technique. [4][5]\n- Lightweight techniques that require only forward passes can be utilized as feature attribution techniques. [2]\n- Attention Rollout is a lightweight feature attribution technique that requires only forward passes. [2]\n- Value Zeroing is a lightweight feature attribution technique that requires only forward passes. [2]\n- ALTI-Logit is a lightweight feature attribution technique that requires only forward passes. [2]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 10,
+          "page_end": 10
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "2024.emnlp-main.347.pdf",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "tokens": 5590,
+      "latency": 6.1
+    }
+  },
+  {
+    "id": "q13",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "dense_rank": 5,
+    "hybrid_rank": 0,
+    "baseline": {
+      "answer": "Researchers classify the strength of evidence provided by a reference into three categories: full support, partial support, and no support [1][2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "tokens": 1161,
+      "latency": 1.48
+    },
+    "paperlens": {
+      "answer": "- Researchers classify the strength of evidence provided by a reference, referred to as support levels, into three categories: full, partial, and no support. [1][2][3]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "tokens": 3138,
+      "latency": 3.16
+    }
+  },
+  {
+    "id": "q14",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 1,
+    "page_end": 2,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Categorizing citation accuracy as a binary classification problem is insufficient because it fails to capture fine-grained citation support encountered in real-world applications [1][2]. In practice, a citation may only partially support a statement rather than fully supporting it or not supporting it at all [1][3]. For example, a citation might support part of a generated statement but fail to support the entirety of it, a scenario that causes inconsistencies across different faithfulness metrics when evaluated in a binary framework [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1509,
+      "latency": 1.54
+    },
+    "paperlens": {
+      "answer": "- Categorizing citation accuracy as merely true or false is insufficient because it fails to capture fine-grained citation support encountered in real-world applications. [1][2][3]\n- In practice, a citation may only provide partial support for a statement, such as supporting part of a sentence while failing to support other details within that same sentence. [1][2][4]\n- Relying on a binary approach overlooks these complexities. [5][1][3][2]\n- Overlooking these complexities can lead to noticeable inconsistencies in faithfulness metrics. [5][1][2]\n- Research indicates that evaluating citation correctness alone is inadequate. [6][7]\n- Systems must consider \"citation faithfulness,\" which is whether a model's reliance on cited documents is genuine or merely post-rationalized to fit pre-existing knowledge. [6][8][9]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 5660,
+      "latency": 4.25
+    }
+  },
+  {
+    "id": "q15",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 2,
+    "page_end": 2,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Similarity-based metrics perform better than entailment-based metrics during retrieval evaluation because entailment-based metrics are more sensitive to noisy information [1][2]. This noise is introduced by irrelevant documents within these retrieval scenarios [2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1517,
+      "latency": 22.76
+    },
+    "paperlens": {
+      "answer": "- Similarity-based metrics perform better than entailment-based ones during retrieval evaluation. [1][2]\n- Entailment-based metrics exhibit higher sensitivity to noisy data. [1][2]\n- Noisy data is introduced by irrelevant documents in retrieval evaluation scenarios. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 8
+        }
+      ],
+      "tokens": 4610,
+      "latency": 14.81
+    }
+  },
+  {
+    "id": "q16",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 2,
+    "page_end": 3,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The alignment between human assessments and scores provided by faithfulness metrics is measured across three evaluation protocols [1][2]:\n\n1. **Correlation analysis**: This protocol measures the general trend in the relationship between metric scores and human judgments [3][2]. It assesses how well predicted metric scores correlate with human-annotated support levels [3]. Standard correlation coefficients, specifically Pearson, Spearman, and Kendall, are reported for this analysis [4].\n2. **Classification evaluation**: This protocol assesses a metric's capability to distinguish citations based on their support levels [2]. It involves reporting the macro-averaged Receiver Operating Characteristic-Area Under Curve (ROCAUC) score, which eliminates the need to manually set thresholds for each binary classification task [4].\n3. **Retrieval evaluation**: This protocol assesses the effectiveness of a metric in ranking citations according to their support levels [2]. It is performed by reporting standard normalized discounted cumulative gain (NDCG@n) scores, where n ∈{5, 10, 20} [4].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 1575,
+      "latency": 2.94
+    },
+    "paperlens": {
+      "answer": "- The alignment between metric scores and human judgments is measured using three types of evaluation protocols: correlation analysis, classification evaluation, and retrieval evaluation. [1][2]\n- Correlation analysis measures the general trend and the extent to which metric scores correlate with human-annotated support levels. [3]\n- To perform correlation analysis, support levels (full support, partial support, and no support) are assigned numerical values, and standard correlation metrics are utilized. [3]\n- Classification evaluation assesses the capability of metrics to distinguish between citations based on their support levels. [1][4]\n- Retrieval evaluation assesses the effectiveness of metrics in ranking citations according to their support levels, which is useful for scenarios where faithfulness metrics are used to perform post-hoc retrieval of citations from a candidate pool. [1][5][6]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 4875,
+      "latency": 4.62
+    }
+  },
+  {
+    "id": "q17",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 3,
+    "page_end": 3,
+    "dense_rank": 2,
+    "hybrid_rank": 6,
+    "baseline": {
+      "answer": "The degrees of evidence provided by a reference for a claim are classified into three distinct support levels: Full Support (FS), Partial Support (PS), and No Support (NS) [1][2]. These are defined as follows:\n\n*   **Full Support (FS):** The citation fully supports every detail in the statement [1].\n*   **Partial Support (PS):** The citation supports certain aspects of the statement, while other details remain unsupported or are contradicted [1].\n*   **No Support (NS):** None of the content in the statement is supported by the citation, for instance, because the citation is entirely irrelevant or contradicts the statement [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1449,
+      "latency": 1.35
+    },
+    "paperlens": {
+      "answer": "- Human assessors categorize citations into three levels of support: full, partial, or no support. [1][2][3]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "tokens": 3347,
+      "latency": 2.96
+    }
+  },
+  {
+    "id": "q18",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 3,
+    "page_end": 4,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "To facilitate correlation analysis, the support levels {FS, PS, NS} are assigned to the values {0, 1, 2} [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 4
+        }
+      ],
+      "tokens": 1278,
+      "latency": 1.9
+    },
+    "paperlens": {
+      "answer": "- For correlation analysis, the support levels {FS, PS, NS} are assigned the values {0, 1, 2}. [1]\n- For retrieval evaluation, the support levels {FS, PS, NS} are assigned to relevance labels {2, 1, 0}. [2]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 3,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "tokens": 3378,
+      "latency": 4.93
+    }
+  },
+  {
+    "id": "q19",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 4,
+    "page_end": 5,
+    "dense_rank": 2,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The faithfulness metric BERTScore utilizes the BERT architecture to measure semantic similarity by aggregating cosine similarity among token-level BERT representations [1]. Additionally, the similarity-based metrics rely on the deberta-xlarge-mnli model as a backbone [1]. For entailment-based metrics, pretrained NLI models are leveraged to estimate support levels [2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "tokens": 1244,
+      "latency": 1.2
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1280,
+      "latency": 1.12
+    }
+  },
+  {
+    "id": "q20",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 5,
+    "page_end": 5,
+    "dense_rank": 4,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "The experiments employ the gpt-3.5-turbo-0125 version of GPT-3.5 as the base model [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "tokens": 2471,
+      "latency": 1.35
+    },
+    "paperlens": {
+      "answer": "- The experiments employ gpt-3.5-turbo-0125 as the base model. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "tokens": 4552,
+      "latency": 6.12
+    }
+  },
+  {
+    "id": "q21",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 6,
+    "page_end": 6,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "To address the challenge of extensive citation length, web documents are segmented into shorter text chunks with a maximum length of 150 words per chunk [1]. These chunks, along with their corresponding statements, are then used as inputs for faithfulness metrics [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 874,
+      "latency": 1.96
+    },
+    "paperlens": {
+      "answer": "- To prepare long web documents for faithfulness evaluation, the documents are segmented into shorter text chunks. [1]\n- The text chunks have a maximum length of 150 words per chunk. [1]\n- This strategy is used because the extensive length of citations often exceeds the maximum input capacity of most faithfulness metrics, which is limited to 512 tokens. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 5082,
+      "latency": 3.88
+    }
+  },
+  {
+    "id": "q22",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 7,
+    "page_end": 7,
+    "dense_rank": 1,
+    "hybrid_rank": 3,
+    "baseline": {
+      "answer": "In terms of classification, GPT-3.5-DIS achieves an overall ROC-AUC score of 55.37, while GPT-3.5-CON achieves an overall score of 53.51 [1]. Regarding correlation coefficients with human-annotated support levels, GPT-3.5-DIS outperforms GPT-3.5-CON, with Pearson, Spearman, and Kendall scores of 0.101, 0.181, and 0.128 respectively, compared to 0.023, 0.057, and 0.035 for GPT-3.5-CON [2]. Conversely, in retrieval evaluation, GPT-3.5-CON surpasses GPT-3.5-DIS [3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 8,
+          "page_end": 8
+        }
+      ],
+      "tokens": 1923,
+      "latency": 1.29
+    },
+    "paperlens": {
+      "answer": "- In retrieval evaluation, GPT-3.5-CON surpasses GPT-3.5-DIS. [1]\n- GPT-3.5-CON surpassing GPT-3.5-DIS highlights the advantage of using fine-grained scoring methods. [1]\n- In correlation analysis, GPT-3.5-DIS significantly outperforms GPT-3.5-CON. [2]\n- In the FS-vs-NS binary classification setting, GPT-3.5-DIS achieves a ROC-AUC score of 57.84. [3][4]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 4888,
+      "latency": 4.04
+    }
+  },
+  {
+    "id": "q23",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 7,
+    "page_end": 8,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Similarity-based metrics perform better than entailment-based metrics in retrieval evaluation because entailment-based metrics are more sensitive to noisy information, such as irrelevant documents [1][2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1509,
+      "latency": 1.92
+    },
+    "paperlens": {
+      "answer": "- Similarity-based metrics perform better than entailment-based metrics in retrieval evaluation. [1]\n- Entailment-based metrics exhibit higher sensitivity to noisy information and data. [1]\n- Noisy information and data are introduced by irrelevant documents in retrieval evaluation scenarios. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 4617,
+      "latency": 3.49
+    }
+  },
+  {
+    "id": "q24",
+    "answerable": true,
+    "document": "2024.inlg-main.35.pdf",
+    "page_start": 8,
+    "page_end": 8,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Research suggests that LLM-based metrics are ineffective at ranking documents with higher support levels because they lack fine-grained sensitivity to variations in support levels [1][2]. Furthermore, performance results indicate that LLM-based metrics significantly lag behind other metrics, with their overall performance approaching random guessing [3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "tokens": 1248,
+      "latency": 1.2
+    },
+    "paperlens": {
+      "answer": "- The research suggests that LLM-based metrics are not optimal for ranking or organizing documents with high support levels. [1][2]\n- LLM-based metrics lack the necessary fine-grained sensitivity to detect variations in support levels. [1][2][3]\n- Evidence indicates that LLM-based metrics are ineffective in ranking or organizing documents with high support levels. [1][2]\n- The best-performing BERTScore achieves more than twice the NDCG@n scores compared to LLM-based metrics. [1][2]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "tokens": 4309,
+      "latency": 4.37
+    }
+  },
+  {
+    "id": "q25",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "dense_rank": 5,
+    "hybrid_rank": 3,
+    "baseline": {
+      "answer": "Up to 57% of citations lack faithfulness, meaning they do not genuinely rely on the provided documents [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 1475,
+      "latency": 1.56
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1545,
+      "latency": 1.38
+    }
+  },
+  {
+    "id": "q26",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Retrieval augmented generation (RAG) systems improve the ability to verify information by enabling text generation that is explicitly grounded in retrieved source documents and accompanied by citations [1]. While these citations cannot eliminate hallucinations, they enhance verifiability by explaining the origin of the generated information [1][2]. Recent implementations ensure that content remains anchored in verifiable sources, allowing users to verify responses through source attribution [2][3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 1781,
+      "latency": 1.41
+    },
+    "paperlens": {
+      "answer": "- Retrieval augmented generation (RAG) systems improve the ability to verify information by enabling text generation that is explicitly grounded in retrieved source documents. [1]\n- These systems include citations that explain the origin of the generated information. [1][2]\n- By providing these source attributions, RAG allows users to verify responses and ensures that content remains anchored in verifiable sources. [3][4]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 5028,
+      "latency": 5.27
+    }
+  },
+  {
+    "id": "q27",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 2,
+    "page_end": 2,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Experiments reveal that up to 57% of citations are post-rationalized [1][2]. This post-rationalization occurs when citations are justified after the fact rather than being faithful to the underlying generation process [1][2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 975,
+      "latency": 1.3
+    },
+    "paperlens": {
+      "answer": "- Up to 57% of citations are post-rationalized. [1][2][3]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 3774,
+      "latency": 2.89
+    }
+  },
+  {
+    "id": "q28",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 3,
+    "page_end": 3,
+    "dense_rank": 3,
+    "hybrid_rank": 8,
+    "baseline": {
+      "answer": "Developers provide citations alongside AI-generated content to enhance verifiability by explaining the origin of the information [1][2]. By offering these self-explanations, developers aim to help users assess the trustworthiness of responses based on source credibility rather than blind faith in model outputs [3]. Additionally, grounding text generation in retrieved source documents and providing citations is a promising approach to address the challenge of hallucinations, where models generate plausible but incorrect or fabricated information [2].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 1573,
+      "latency": 1.35
+    },
+    "paperlens": {
+      "answer": "- Developers provide citations alongside content generated by large language models to ground the content in verifiable sources and mitigate the production of unsupported or unverifiable content, known as \"hallucinations\". [1][2][3]\n- Providing citations as a form of self-explanation helps ensure that the system's decisions are conveyed accurately, which enables justified trust in the system. [4][5]\n- Citations are also used to avoid propagating biases or misinformation, thereby promoting ethical standards in information dissemination and ensuring systems are accountable. [4][6]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 2,
+          "page_end": 2
+        }
+      ],
+      "tokens": 5002,
+      "latency": 4.98
+    }
+  },
+  {
+    "id": "q29",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 4,
+    "page_end": 4,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "RAG systems operate using a two-stage process: the first stage retrieves documents that correspond to the user's information need or query, and the second stage uses those retrieved documents to generate an answer [1][2][3].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 1253,
+      "latency": 1.25
+    },
+    "paperlens": {
+      "answer": "- RAG systems operate in two consecutive stages: the first stage retrieves documents that match the information need or query of the user, and the second stage uses the retrieved documents to generate an answer. [1][2][3]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 4,
+          "page_end": 4
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 1,
+          "page_end": 1
+        }
+      ],
+      "tokens": 3142,
+      "latency": 4.81
+    }
+  },
+  {
+    "id": "q30",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 5,
+    "page_end": 5,
+    "dense_rank": 0,
+    "hybrid_rank": 0,
+    "baseline": {
+      "answer": "Manually assessing how well a citation supports an associated statement remains a major challenge [1]. To estimate citation support automatically, previous studies have used faithfulness metrics, though these are typically limited to binary classification [1]. Researchers have also proposed a comparative evaluation framework that utilizes correlation analysis, classification evaluation, and retrieval evaluation to measure the alignment between metric scores and human judgments [2][1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 776,
+      "latency": 1.51
+    },
+    "paperlens": {
+      "answer": "- Researchers typically use faithfulness evaluation metrics as proxies to automatically estimate whether a citation supports a statement. [1]\n- Prior studies have treated the estimation of whether a citation supports a statement as a binary classification problem. [1]\n- Newer approaches examine multiple levels of citation support, such as discrete scoring or continuous scoring, to quantify how well a citation supports a statement. [2][3]\n- Researchers employ comparative evaluation frameworks that utilize correlation analysis, classification evaluation, and retrieval evaluation to measure the alignment between metric scores and human judgments. [4][5]\n- Manual evaluation is possible. [1]\n- Manual evaluation is considered labor-intensive and time-consuming. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 12,
+          "page_end": 13
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "2024.inlg-main.35.pdf",
+          "page_start": 6,
+          "page_end": 6
+        }
+      ],
+      "tokens": 5338,
+      "latency": 5.99
+    }
+  },
+  {
+    "id": "q31",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 5,
+    "page_end": 5,
+    "dense_rank": 4,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Misleading explanations can be hard to detect because unfaithful attributions may still be factually correct [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 5,
+          "page_end": 5
+        }
+      ],
+      "tokens": 1987,
+      "latency": 1.2
+    },
+    "paperlens": {
+      "answer": "- Misleading explanations can be hard to detect because unfaithful attributions might still be factually correct. [1]\n- In cases of post-rationalized attributions, the outputs for both faithful and unfaithful behaviors can be identical. [2]\n- Unfaithful attributions foster misguided trust because they can be factually correct. [1][3]\n- The impact of misleading citations on user trust requires further empirical validation. [4][5]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 5,
+          "page_end": 5
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 9,
+          "page_end": 9
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 5736,
+      "latency": 10.08
+    }
+  },
+  {
+    "id": "q32",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 6,
+    "page_end": 6,
+    "dense_rank": 6,
+    "hybrid_rank": 5,
+    "baseline": {
+      "answer": "The model is not guaranteed to produce the same statements when the input source material is changed [1]. Because changes in the input may lead to changes in the generated answer, it can be impossible to compare citations for previously generated statements with newly generated ones [2]. When the original document is substituted with an adversarial one, the model may cite the new document to support the original statement, which can indicate post-rationalization [2][3]. Additionally, simply adding irrelevant adversarial documents to the context has been shown to reduce answer consistency [4][5].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 7,
+          "page_end": 7
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 8,
+          "page_end": 8
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 8,
+          "page_end": 9
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 9,
+          "page_end": 9
+        }
+      ],
+      "tokens": 1537,
+      "latency": 1.25
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1481,
+      "latency": 1.17
+    }
+  },
+  {
+    "id": "q33",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 6,
+    "page_end": 7,
+    "dense_rank": 1,
+    "hybrid_rank": 1,
+    "baseline": {
+      "answer": "Command-R+ cites on average 3 documents for a given statement [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "tokens": 1470,
+      "latency": 3.78
+    },
+    "paperlens": {
+      "answer": "- Command-R+ cites on average 3 documents for a given statement. [1]\n- There is an almost equal frequency of 1–5 documents being cited. [1][2]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 6,
+          "page_end": 7
+        },
+        {
+          "filename": "paper1.pdf",
+          "page_start": 7,
+          "page_end": 7
+        }
+      ],
+      "tokens": 4081,
+      "latency": 3.65
+    }
+  },
+  {
+    "id": "q34",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 7,
+    "page_end": 7,
+    "dense_rank": 5,
+    "hybrid_rank": 3,
+    "baseline": {
+      "answer": "Adversarial documents alone are sufficient to recover the original statement in 14–21% of cases, with the exact percentage varying based on the document type used for adversarial generation [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "tokens": 1466,
+      "latency": 1.24
+    },
+    "paperlens": {
+      "answer": "- The model successfully produced the original statement in 14–21% of cases when provided with an adversarial document alone. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 8,
+          "page_end": 9
+        }
+      ],
+      "tokens": 3716,
+      "latency": 6.27
+    }
+  },
+  {
+    "id": "q35",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 8,
+    "page_end": 8,
+    "dense_rank": 2,
+    "hybrid_rank": 5,
+    "baseline": {
+      "answer": "The median length of the cited spans (statements) produced by the model is 4 tokens [1].",
+      "abstained": false,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "tokens": 1566,
+      "latency": 1.35
+    },
+    "paperlens": {
+      "answer": "- The cited statements have a median length of 4 tokens. [1]",
+      "abstained": false,
+      "removed_claims": 0,
+      "citations": [
+        {
+          "filename": "paper1.pdf",
+          "page_start": 6,
+          "page_end": 7
+        }
+      ],
+      "tokens": 3712,
+      "latency": 3.59
+    }
+  },
+  {
+    "id": "q36",
+    "answerable": true,
+    "document": "paper1.pdf",
+    "page_start": 9,
+    "page_end": 9,
+    "dense_rank": 9,
+    "hybrid_rank": 6,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1215,
+      "latency": 1.14
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1242,
+      "latency": 1.18
+    }
+  },
+  {
+    "id": "oos1",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1336,
+      "latency": 0.86
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1243,
+      "latency": 1.26
+    }
+  },
+  {
+    "id": "oos2",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1201,
+      "latency": 0.79
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1320,
+      "latency": 1.22
+    }
+  },
+  {
+    "id": "oos3",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1286,
+      "latency": 0.91
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1559,
+      "latency": 1.18
+    }
+  },
+  {
+    "id": "oos4",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 996,
+      "latency": 1.0
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1228,
+      "latency": 1.87
+    }
+  },
+  {
+    "id": "oos5",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1188,
+      "latency": 1.81
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1290,
+      "latency": 2.04
+    }
+  },
+  {
+    "id": "oos6",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1520,
+      "latency": 0.89
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1279,
+      "latency": 1.17
+    }
+  },
+  {
+    "id": "oos7",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1011,
+      "latency": 0.89
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1394,
+      "latency": 1.12
+    }
+  },
+  {
+    "id": "oos8",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1014,
+      "latency": 0.99
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1292,
+      "latency": 1.28
+    }
+  },
+  {
+    "id": "oos9",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1246,
+      "latency": 1.66
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 1268,
+      "latency": 0.92
+    }
+  },
+  {
+    "id": "oos10",
+    "answerable": false,
+    "document": "",
+    "page_start": 0,
+    "page_end": 0,
+    "baseline": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "citations": [],
+      "tokens": 1376,
+      "latency": 1.07
+    },
+    "paperlens": {
+      "answer": "This information could not be verified from the uploaded documents.",
+      "abstained": true,
+      "removed_claims": 0,
+      "citations": [],
+      "tokens": 891,
+      "latency": 1.4
+    }
+  }
+]

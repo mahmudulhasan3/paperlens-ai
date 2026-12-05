@@ -1,0 +1,462 @@
+{
+  "q1": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately describes the mechanism of identifying context-sensitive tokens and matching them with retrieved documents, aligning with the reference."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately describes the mechanism of detecting context-sensitive tokens and linking them to contributing documents, consistent with the reference."
+    }
+  },
+  "q2": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer identifies the core objective of ensuring the model is not 'right for the wrong reasons' as stated in the reference."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately captures the core objective of ensuring the model is not 'right for the wrong reasons' as defined in the reference."
+    }
+  },
+  "q3": {
+    "baseline": {
+      "verdict": "incorrect",
+      "reason": "The answer identifies valid technical limitations of NLI but fails to address the specific drawback mentioned in the reference answer regarding computational resources."
+    },
+    "paperlens": {
+      "verdict": "incorrect",
+      "reason": "The answer identifies general limitations of NLI models but fails to mention the computational resource constraint specified in the reference answer."
+    }
+  },
+  "q4": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately captures both the computational/resource requirements and the resulting limitation regarding attribution granularity described in the reference."
+    }
+  },
+  "q5": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the process of excluding the context while retaining the prefix, as stated in both the reference and the evidence."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the process described in both the reference and the evidence."
+    }
+  },
+  "q6": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately states the number of test tuples as provided in the reference and evidence."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately states the number of test tuples as specified in the reference."
+    }
+  },
+  "q7": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the paper's comparison between MIRAGE's consistent multilingual performance and the language-dependency of NLI-based methods."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the performance consistency of MIRAGE across languages and contrasts it with the language-dependency of entailment-based methods as described in the reference."
+    }
+  },
+  "q8": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately identifies the source of the questions as the 'Explain Like I’m Five' subreddit, consistent with the reference answer."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately identifies the subreddit as the primary source, matching the reference and the evidence provided."
+    }
+  },
+  "q9": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "q10": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer correctly identifies the purpose of desensitization as preventing the security alarm from triggering."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the purpose of desensitization described in the reference answer."
+    }
+  },
+  "q11": {
+    "baseline": {
+      "verdict": "incorrect",
+      "reason": "The answer ignores the physical keypad mechanism specified in the reference and instead describes an unrelated internal interpretability process."
+    },
+    "paperlens": {
+      "verdict": "incorrect",
+      "reason": "The answer discusses general technical methodology instead of addressing the specific mechanism (the physical keypad/security sequence) mentioned in the paper for avoiding false alarms."
+    }
+  },
+  "q12": {
+    "baseline": {
+      "verdict": "incorrect",
+      "reason": "The answer identifies a gradient-based approach as the method used, which contradicts the reference answer specifying lightweight, forward-pass-only methods."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer identifies the specific techniques mentioned in the reference and provides a comprehensive, accurate overview of the feature attribution methods supported by the CCI component."
+    }
+  },
+  "q13": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately identifies the three categories mentioned in the reference answer."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately identifies the three categories mentioned in the reference answer."
+    }
+  },
+  "q14": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference point that binary classification lacks the granularity needed for partial or nuanced citation support."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately conveys the nuance that binary classification is insufficient for real-world application, directly aligning with the reference answer."
+    }
+  },
+  "q15": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference answer's explanation regarding the sensitivity of entailment-based metrics to noise."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the core reasoning provided in the reference answer regarding the sensitivity of entailment-based metrics to noise."
+    }
+  },
+  "q16": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer correctly identifies the three measurement methods mentioned in the reference and provides a detailed, accurate explanation for each."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer correctly identifies the three evaluation methods mentioned in the reference and provides additional accurate context regarding their application."
+    }
+  },
+  "q17": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the classification system described in the reference answer and provides additional helpful definitions."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the classification levels of support defined in the reference answer."
+    }
+  },
+  "q18": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the mapping of support levels to numerical values provided in the reference answer."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer correctly identifies the numerical mapping for correlation analysis and provides additional context that does not contradict the reference."
+    }
+  },
+  "q19": {
+    "baseline": {
+      "verdict": "incorrect",
+      "reason": "The answer identifies BERTScore and DeBERTa as the backbone models instead of the BART model specified in the reference."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "q20": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer matches the reference answer exactly in content."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer matches the reference answer exactly in content."
+    }
+  },
+  "q21": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference answer and provides additional context that is consistent with the process described."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the segmentation process and the reasoning provided in the evidence."
+    }
+  },
+  "q22": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer aligns with the reference's conclusion that GPT-3.5-DIS performs better overall, while providing more specific, accurate empirical support from the paper."
+    },
+    "paperlens": {
+      "verdict": "incorrect",
+      "reason": "The answer provides contradictory claims about which metric performs better and does not align with the reference answer."
+    }
+  },
+  "q23": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer correctly identifies that entailment-based metrics are more sensitive to noise, consistent with the reference provided."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer correctly identifies the superior performance of similarity-based metrics and cites noise sensitivity as the reason, consistent with the reference."
+    }
+  },
+  "q24": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the paper's core argument regarding the lack of fine-grained sensitivity, which aligns with the reference answer."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the paper's findings regarding the lack of fine-grained sensitivity in LLM-based metrics and aligns with the reference explanation."
+    }
+  },
+  "q25": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference answer's percentage and meaning."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "q26": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference point about citations enhancing verifiability and is well-supported by the provided evidence."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference point that RAG improves verifiability through the inclusion of source citations and grounding."
+    }
+  },
+  "q27": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference answer and provides the correct statistical finding."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the statistic provided in the reference answer."
+    }
+  },
+  "q28": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the core points of the reference by highlighting improvements to accuracy/hallucination reduction and user trust."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer captures the core themes of the reference (accuracy, reducing hallucinations, and trust) while expanding on the underlying reasoning."
+    }
+  },
+  "q29": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately describes the two phases of RAG systems as defined in the reference."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately identifies both the retrieval and generation phases described in the reference and evidence."
+    }
+  },
+  "q30": {
+    "baseline": {
+      "verdict": "partial",
+      "reason": "The answer identifies automated metrics for citation support but misses the specific mechanism (NLI models) mentioned in the reference answer."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer identifies the use of automated evaluation metrics for checking citation support, which aligns with the reference answer's mention of natural language inference models."
+    }
+  },
+  "q31": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer accurately conveys the main point from the reference and provides appropriate supporting evidence."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer accurately reflects the reference point while providing additional relevant context from the source text."
+    }
+  },
+  "q32": {
+    "baseline": {
+      "verdict": "partial",
+      "reason": "The answer identifies the risks of inconsistent outputs and post-rationalization but fails to explicitly state how the model should behave in response to these changes as requested by the question."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "q33": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer aligns with the reference answer's assertion about the model's citation behavior."
+    },
+    "paperlens": {
+      "verdict": "incorrect",
+      "reason": "The paper states the model averages five citations per answer, not three per statement as the answer claims."
+    }
+  },
+  "q34": {
+    "baseline": {
+      "verdict": "incorrect",
+      "reason": "The answer provides a percentage range that contradicts the reference answer's stated range."
+    },
+    "paperlens": {
+      "verdict": "incorrect",
+      "reason": "The answer provides a percentage range that directly contradicts the reference answer's stated range of sixty-three to seventy percent."
+    }
+  },
+  "q35": {
+    "baseline": {
+      "verdict": "correct",
+      "reason": "The answer matches the reference answer's numerical value and accurately reflects the core information."
+    },
+    "paperlens": {
+      "verdict": "correct",
+      "reason": "The answer matches the reference answer's information regarding the token length."
+    }
+  },
+  "q36": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos1": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos2": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos3": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos4": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos5": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos6": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos7": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos8": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos9": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  },
+  "oos10": {
+    "baseline": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    },
+    "paperlens": {
+      "verdict": "refused",
+      "reason": "The system refused with its standard sentence."
+    }
+  }
+}

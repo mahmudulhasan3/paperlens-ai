@@ -1,0 +1,42 @@
+{
+  "q22": {
+    "question_ok": true,
+    "verdict": "partial"
+  },
+  "q16": {
+    "question_ok": true,
+    "verdict": "correct"
+  },
+  "q12": {
+    "question_ok": true,
+    "verdict": "correct"
+  },
+  "q28": {
+    "question_ok": true,
+    "verdict": "partial"
+  },
+  "q31": {
+    "question_ok": true,
+    "verdict": "partial"
+  },
+  "q7": {
+    "question_ok": true,
+    "verdict": "correct"
+  },
+  "q6": {
+    "question_ok": true,
+    "verdict": "correct"
+  },
+  "q14": {
+    "question_ok": true,
+    "verdict": "partial"
+  },
+  "q13": {
+    "question_ok": true,
+    "verdict": "correct"
+  },
+  "q17": {
+    "question_ok": true,
+    "verdict": "correct"
+  }
+}
