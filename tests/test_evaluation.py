@@ -1,5 +1,5 @@
-from common import first_relevant_rank, is_relevant, parse_json_object
-from report import average, percent, retrieval_rows
+from evaluation.common import first_relevant_rank, is_relevant, parse_json_object
+from evaluation.report import average, percent, retrieval_rows
 
 ITEM = {
     "id": "q1",
