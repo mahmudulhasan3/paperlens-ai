@@ -6,7 +6,7 @@
 
 Upload PDFs, ask questions, summarize, compare papers, or extract specific information. Every statement is verified against the source text before it is shown.
 
-[🚀 Live Demo](https://paperlens-ai-project.streamlit.app/) · [📖 API Documentation](https://paperlens-ai-9meo.onrender.com/docs)
+[🚀 Live Demo](https://paperlens-ai-project.streamlit.app/) · [📖 API Documentation](https://paperlens-ai-1.onrender.com/docs)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
